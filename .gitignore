@@ -1,0 +1,20 @@
+
+# Python files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Private database
+stock.db
+
+# Environment variables and secrets
+.env
+
+# Generated CSV exports
+smart_stock_inventory.csv
+
+# Editor settings
+.vscode/
